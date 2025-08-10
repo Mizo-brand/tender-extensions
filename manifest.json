@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Tehspec GZ KZ",
+  "version": "1.0",
+  "description": "Добавляет кнопку 'Тех' для быстрого получения технической спецификации.",
+  
+  "host_permissions": [
+    "https://*.goszakup.gov.kz/*",
+    "https://lotbot-chromeextentiontehspecc-beta-01-486056620600.us-central1.run.app/*"
+  ],
+  
+  "content_scripts": [
+    {
+      "matches": ["https://*.goszakup.gov.kz/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
